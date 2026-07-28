@@ -1,0 +1,25 @@
+ # Datos (no se versionan, se documentan en el README cómo descargarlos)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Modelos entrenados (pesan mucho)
+models/*
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Entornos
+.venv/
+env/
+
+# Sistema
+.DS_Store
+Thumbs.db
